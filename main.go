@@ -10,7 +10,7 @@ import (
 )
 
 func main() {
-	a := 2
+	a := 3
 	switch a {
 	case 1:
 		fmt.Println("hello")
@@ -39,6 +39,12 @@ func main() {
 		fmt.Println("==6==")
 		//ds.UseSliceLiteral()
 		fmt.Println("==7==")
-		ds.UseSliceLengthCapacity()
+		//ds.UseSliceLengthCapacity()
+	case 3:
+		fmt.Println("==1==")
+		ds.UseMaps()
+		fmt.Println("==2==")
+		ds.UseMapLiterals()
+
 	}
 }
