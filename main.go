@@ -7,7 +7,6 @@ import (
 	"practice/conditions"
 	"practice/ds"
 	"practice/loop"
-	"practice/pointers"
 )
 
 func main() {
@@ -25,17 +24,21 @@ func main() {
 		fmt.Println(time.Now().Weekday())
 		conditions.UseDefer()
 	case 2:
-		pointers.UsePointers()
-		ds.UseVertex()
-		fmt.Println("===")
-		ds.UserVertexPointer()
-		fmt.Println("===")
-		ds.UseVertexLiterals()
-		fmt.Println("===")
-		ds.UseArray()
-		fmt.Println("===")
-		ds.UseSlice()
-		fmt.Println("===")
-		ds.UseSlicePointer()
+		//pointers.UsePointers()
+		//ds.UseVertex()
+		fmt.Println("==1==")
+		//ds.UserVertexPointer()
+		fmt.Println("==2==")
+		//ds.UseVertexLiterals()
+		fmt.Println("==3==")
+		//ds.UseArray()
+		fmt.Println("==4==")
+		//ds.UseSlice()
+		fmt.Println("==5==")
+		//ds.UseSlicePointer()
+		fmt.Println("==6==")
+		//ds.UseSliceLiteral()
+		fmt.Println("==7==")
+		ds.UseSliceLengthCapacity()
 	}
 }
